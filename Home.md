@@ -1,1 +1,1 @@
-Welcome to the GPS wiki!
+[SW architecture](https://github.com/jhg-github/GPS/wiki/SW-architecture)
